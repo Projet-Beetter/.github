@@ -1,4 +1,6 @@
-# Projet Beetter
+<p align="center">
+  <img src="Logo_Beetter.svg" alt="Beetter" width="320" />
+</p>
 
 **Beetter** est un système de monitoring de ruches connectées, développé dans le cadre d'un projet étudiant à l'[ESIEE Paris](https://www.esiee.fr/).
 
